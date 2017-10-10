@@ -58,3 +58,33 @@ printwasteminimizer.com | Print Waste Minimizer
 poziworld.com | PoziWorld<br>Pozi World<br>posi world
 google.com | Google<br>Google search<br>Google homepage
 yandex.ru | Yandex<br>Yandex search<br>Yandex homepage
+
+
+## Frequently asked questions
+
+* **_Why does command X work on site Y, but it does not work on site Z?_**
+
+  Each site/player has its own set of supported commands.
+
+  To check the supported commands for a certain player, in your browser:
+  * right-click the PoziTone icon to the right of the address bar;
+  * click “Built-in modules”;
+  * find and click the desired player name in the left nav of the Options page;
+  * see the “Available buttons” section which lists all the supported commands for this player.
+
+* **_Commands are recognized properly, but they do not seem to work on any site. Why?_**
+
+  If the app shows a warning sign (a triangle with an exclamation mark inside) in the top right corner, please make sure you activate voice control directly from a partner extension:
+  * exit the app by clicking X in the top right corner or by pressing Alt+F4;
+  * right-click the icon of a partner extension to the right of the address bar in your browser;
+  * click “Activate voice control”.
+
+* **_The app used to show the text of a command it recognizes, but not anymore. How can I make it show again?_**
+
+  Check the app menu: Settings > View > Show received commands.
+
+  <sub>If you do not see the app menu, press Alt on your keyboard. To always show it, Settings > Window > Auto-hide menu (press Alt).<sub>
+
+* **_I have another command-related question, but it is not listed here. How can I contact you?_**
+
+  You can reach us out via our [feedback form](https://goo.gl/forms/dKUD2XLmazyLcEP93).
