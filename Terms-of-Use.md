@@ -1,4 +1,4 @@
-> _Last updated_: May 28, 2017
+> _Last updated_: October 15, 2017
 
 _Please read this agreement carefully; this is a binding contract._
 
@@ -209,7 +209,7 @@ In an effort to enhance the performance of the Service, the Service may access u
 
 ## 19. Questions? Contact us
 
-If you have any questions about our Terms of Use, please contact us by email at &#101;&#108;&#102;&#45;&#116;&#101;&#114;&#109;&#115;&#45;&#111;&#102;&#45;&#117;&#115;&#101;&#64;&#112;&#111;&#122;&#105;&#119;&#111;&#114;&#108;&#100;&#46;&#99;&#111;&#109;.
+If you have any questions about our Terms of Use, please contact us by email at &#101;&#108;&#102;&#45;&#116;&#101;&#114;&#109;&#115;&#45;&#111;&#102;&#45;&#117;&#115;&#101;&#64;&#112;&#111;&#122;&#105;&#119;&#111;&#114;&#108;&#100;&#46;&#99;&#111;&#109; or reach us out via our [feedback form](https://goo.gl/forms/dKUD2XLmazyLcEP93).
 
 
 ## 20. Privacy Policy
