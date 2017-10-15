@@ -42,6 +42,11 @@
 - [webpack-target-electron-renderer](https://www.npmjs.com/package/webpack-target-electron-renderer) — [MIT](https://github.com/chentsulin/webpack-target-electron-renderer/blob/master/LICENSE).
 - [winston](https://www.npmjs.com/package/winston) — [MIT](https://github.com/winstonjs/winston/blob/master/LICENSE).
 
+### Other
+
+- [Chrome Native Messaging for Node.js](https://github.com/jdiamond/chrome-native-messaging).
+- [Dialogflow](https://dialogflow.com).
+
 ## Visuals
 
 ### Icons
