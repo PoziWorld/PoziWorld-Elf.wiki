@@ -1,4 +1,4 @@
-> _Last updated_: May 27, 2017
+> _Last updated_: October 15, 2017
 
 This privacy policy has been compiled to better serve those who are concerned with how their “Personally Identifiable Information” (PII) is being used. PII, as described in US privacy law and information security, is information that can be used on its own or with other information to identify, contact, or locate a single person, or to identify an individual in context.
 
@@ -37,4 +37,4 @@ We may occasionally update this privacy policy. When we do, we will also revise 
 
 ## Contact us
 
-We welcome your comments regarding this privacy policy. If you believe that we have not adhered to this policy, please contact us by [email](mailto:&#101;&#108;&#102;&#45;&#97;&#112;&#112;&#45;&#112;&#114;&#105;&#118;&#97;&#99;&#121;&#45;&#112;&#111;&#108;&#105;&#99;&#121;&#64;&#112;&#111;&#122;&#105;&#119;&#111;&#114;&#108;&#100;&#46;&#99;&#111;&#109;), and we will use commercially reasonable efforts to promptly determine and remedy the problem.
+We welcome your comments regarding this privacy policy. If you believe that we have not adhered to this policy, please contact us by [email](mailto:&#101;&#108;&#102;&#45;&#97;&#112;&#112;&#45;&#112;&#114;&#105;&#118;&#97;&#99;&#121;&#45;&#112;&#111;&#108;&#105;&#99;&#121;&#64;&#112;&#111;&#122;&#105;&#119;&#111;&#114;&#108;&#100;&#46;&#99;&#111;&#109;) or reach us out via our [feedback form](https://goo.gl/forms/dKUD2XLmazyLcEP93), and we will use commercially reasonable efforts to promptly determine and remedy the problem.
