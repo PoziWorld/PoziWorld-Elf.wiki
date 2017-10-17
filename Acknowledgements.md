@@ -45,6 +45,7 @@
 ### Other
 
 - [Chrome Native Messaging for Node.js](https://github.com/jdiamond/chrome-native-messaging).
+- [Node.js](https://nodejs.org) — [licensing information](https://raw.githubusercontent.com/nodejs/node/master/LICENSE).
 - [Dialogflow](https://dialogflow.com).
 
 ## Visuals
