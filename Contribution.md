@@ -17,4 +17,4 @@ If you know any foreign language or just noticed a discrepancy in the [translati
 
 ## Incentive
 
-If you appreciate the work we have done, please consider stimulating [PoziWorld Elf](https://github.com/PoziWorld/PoziWorld-Elf/blob/master/README.md) development via [PayPal](https://www.paypal.me/poziworld), [Square Cash](https://cash.me/$PoziWorld), or [Coinbase](https://www.coinbase.com/checkouts/175d457cd15ff519444e5c892ed08cac).
+If you appreciate the work we have done, please consider stimulating [PoziWorld Elf](https://github.com/PoziWorld/PoziWorld-Elf/blob/master/README.md) development via [PayPal](https://www.paypal.me/poziworld), [Square Cash](https://cash.me/$PoziWorld), or [Coinbase](https://commerce.coinbase.com/checkout/49e07997-8ce0-434a-b6b1-f3510873dda8).
